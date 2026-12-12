@@ -1,304 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-    <title>About | Siddhant Naik</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="about.css">
-    <script src="https://unpkg.com/feather-icons"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Siddhant Naik</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/about.css">
+  <script src="https://unpkg.com/feather-icons"></script>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">About</div>
-            <ul class="nav-menu" id="nav-menu">
-                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
-                <li class="nav-item"><a href="about.html" class="nav-link active">About</a></li>
-                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
-                <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
-                <li class="nav-item"><a href="resume.html" class="nav-link">Resume</a></li>
-                <li class="nav-item"><button id="toggle-theme" class="theme-btn" aria-label="Toggle theme">☀️</button></li>
-            </ul>
-            <div class="hamburger" id="hamburger" aria-label="Toggle navigation">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Siddhant Naik</a>
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link active">About</a></li>
+        <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
+        <li class="nav-item"><a href="resume.html" class="nav-link">Resume</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        <li class="nav-item"><button id="toggle-theme" class="theme-btn" aria-label="Toggle theme">☀️</button></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="page-hero about-hero">
+    <div class="profile-avatar-wrap">
+      <img src="assets/images/Siddhant1.jpg" alt="Siddhant Naik" class="profile-avatar">
+    </div>
+    <h1>Hi, I'm <span class="gradient-text">Siddhant Naik</span></h1>
+    <p class="hero-subtitle">Software Developer &amp; Full-Stack Web Developer building responsive user interfaces, REST APIs, and cloud-deployed applications.</p>
+  </header>
+
+  <main class="container">
+    <section class="bento-grid">
+      <article class="glass-card bento-span-6 reveal">
+        <div class="bento-card-header">
+          <i data-feather="user"></i>
+          <h2>Who Am I?</h2>
         </div>
-    </nav>
+        <p class="bento-text">I am a dedicated learner and builder exploring how cloud infrastructure, data-driven insights, and modern web interfaces come together to solve real-world problems.</p>
+        <p class="bento-text">Through hands-on industry simulations and self-driven projects, I continuously sharpen my technical foundation and problem-solving mindset.</p>
+      </article>
 
-    <header class="hero-header">
-        <div class="hero-content">
-            <div class="intro-image">
-                    <div class="profile-image-container">
-                        <img src="Siddhant1.jpg" alt="Profile Image of Siddhant Naik" class="profile-img">
-                        <div class="image-border"></div>
-                    </div>
-                </div>
-            <h1>Siddhant Naik</h1>
-            <p class="hero-subtitle">3rd Year BCA Student & Aspiring IT Professional</p>
+      <article class="glass-card bento-span-6 reveal">
+        <div class="bento-card-header">
+          <i data-feather="target"></i>
+          <h2>What I'm Looking For</h2>
         </div>
-    </header>
+        <ul class="bento-list">
+          <li>Entry-level or internship roles in Cloud, Data Analytics, or Web Development</li>
+          <li>Collaborative teams where I can contribute and learn from experienced engineers</li>
+          <li>Challenging projects that push my technical and creative boundaries</li>
+        </ul>
+      </article>
 
-    <main class="main-container">
-        <!-- Introduction Section -->
-        <section class="intro-section">
-            <div class="intro-content">
-                <div class="intro-text">
-                    <h2><i data-feather="user"></i>Who Am I?</h2>
-                    <p class="intro-description">Hi! I'm Siddhant, a passionate 3rd year Bachelor of Computer Applications (BCA) student based in Mumbai, Maharashtra. I'm genuinely excited about technology and eager to learn everything I can about the IT industry.</p>
-                    
-                    <p>I'm currently studying at The Little Flower's College, Andheri, where I'm building my foundation in computer science, programming, and IT fundamentals. While I'm still learning and gaining experience, I've already had the opportunity to work part-time at Speedlink Courier Service doing data entry work, which taught me the importance of accuracy and attention to detail in a professional environment.</p>
-                    
-                   <p>My interest in tech started early with local competitions and challenges. Now, I’m focused on building real skills through online courses and hands-on projects. I am new to the working world, but I am excited, hardworking, and ready to learn everything I can.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- What I'm Looking For Section -->
-        <section class="looking-for-section">
-            <div class="section-header">
-                <h2><i data-feather="target"></i>What I'm Looking For</h2>
-            </div>
-            <div class="looking-for-grid">
-                <div class="looking-for-item">
-                    <div class="item-icon">
-                        <i data-feather="book-open"></i>
-                    </div>
-                    <h3>Learning Opportunities</h3>
-                    <p>Excited to gain practical experience and learn from experienced professionals in real-world scenarios.</p>
-                </div>
-                <div class="looking-for-item">
-                    <div class="item-icon">
-                        <i data-feather="zap"></i>
-                    </div>
-                    <h3>Entry-Level Challenges</h3>
-                    <p>Ready to take on new challenges that will help me grow professionally and apply my knowledge.</p>
-                </div>
-                <div class="looking-for-item">
-                    <div class="item-icon">
-                        <i data-feather="users"></i>
-                    </div>
-                    <h3>Mentorship & Guidance</h3>
-                    <p>Looking for opportunities to work with and learn from experienced teams and mentors.</p>
-                </div>
-                <div class="looking-for-item">
-                    <div class="item-icon">
-                        <i data-feather="heart"></i>
-                    </div>
-                    <h3>Making a Difference</h3>
-                    <p>Want to contribute positively while developing my skills and building my career in technology.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section class="skills-overview-section">
-            <div class="section-header">
-                <h2><i data-feather="code"></i>Programming Languages & Learning</h2>
-            </div>
-            <div class="skills-overview-grid">
-                <div class="skills-column">
-                    <h3>Currently Learning</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">HTML5 & CSS3</div>
-                        <div class="skill-item">JavaScript (Basic)</div>
-                        <div class="skill-item">Python (Basic)</div>
-                        <div class="skill-item">Swift (Learning)</div>
-                    </div>
-                </div>
-                <div class="skills-column">
-                    <h3>Tools & Technologies</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">Microsoft Excel</div>
-                        <div class="skill-item">Google Spreadsheets</div>
-                        <div class="skill-item">WordPress (Basic)</div>
-                        <div class="skill-item">Git & GitHub</div>
-                        <div class="skill-item">VS Code</div>
-                    </div>
-                </div>
-                <div class="skills-column">
-                    <h3>Cloud & Modern Tech (Self-Learning)</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">AWS Basics</div>
-                        <div class="skill-item">Azure Basics</div>
-                        <div class="skill-item">SEO Basics</div>
-                        <div class="skill-item">Cybersecurity Concepts</div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- My Experience Section -->
-        <section class="experience-overview-section">
-            <div class="section-header">
-                <h2><i data-feather="briefcase"></i>My Experience So Far</h2>
-            </div>
-            <div class="experience-timeline">
-                <div class="experience-item">
-                    <div class="experience-icon">
-                        <i data-feather="file-text"></i>
-                    </div>
-                    <div class="experience-content">
-                        <h3>Data Entry Work</h3>
-                        <p class="experience-duration">Speedlink Courier Service | Sep 2024 - Nov 2024</p>
-                        <p>Worked handling HDFC Bank documents, barcode scanning, and Excel data management. This experience taught me the importance of accuracy and professionalism in a work environment.</p>
-                    </div>
-                </div>
-
-                <div class="experience-item">
-                    <div class="experience-icon">
-                        <i data-feather="award"></i>
-                    </div>
-                    <div class="experience-content">
-                        <h3>Continuous Learning</h3>
-                        <p class="experience-duration">Completed 12+ Certifications</p>
-                        <p>Obtained certifications from platforms like Coursera, Forage, and GeeksforGeeks covering cloud computing, data analytics, cybersecurity, web development, and AI technologies.</p>
-                    </div>
-                </div>
-
-                <div class="experience-item">
-                    <div class="experience-icon">
-                        <i data-feather="monitor"></i>
-                    </div>
-                    <div class="experience-content">
-                        <h3>Personal Projects</h3>
-                        <p class="experience-duration">Ongoing Development</p>
-                        <p>Built a calculator web app and this portfolio website to practice my coding skills and demonstrate what I'm learning through hands-on projects.</p>
-                    </div>
-                </div>
-
-                <div class="experience-item">
-                    <div class="experience-icon">
-                        <i data-feather="users"></i>
-                    </div>
-                    <div class="experience-content">
-                        <h3>Freelance Attempts</h3>
-                        <p class="experience-duration">Recent Experience</p>
-                        <p>Started exploring freelance work with LinkedIn job posting data management, learning about client communication and remote work practices.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Personal Interests Section -->
-        <section class="interests-section">
-            <div class="section-header">
-                <h2><i data-feather="smile"></i>When I'm Not Coding</h2>
-            </div>
-            <div class="interests-grid">
-                <div class="interest-card">
-                    <div class="interest-icon">
-                        <i data-feather="headphones"></i>
-                    </div>
-                    <h3>Entertainment</h3>
-                    <p>I love listening to stories, music, and watching movies and web series. I even curate content for my Telegram channel!</p>
-                </div>
-                <div class="interest-card">
-                    <div class="interest-icon">
-                        <i data-feather="target"></i>
-                    </div>
-                    <h3>Board Games</h3>
-                    <p>Enjoy playing carrom and chess - they help me think strategically and provide great relaxation time.</p>
-                </div>
-                <div class="interest-card">
-                    <div class="interest-icon">
-                        <i data-feather="book"></i>
-                    </div>
-                    <h3>Continuous Learning</h3>
-                    <p>Always exploring new technologies and trying to understand how things work behind the scenes.</p>
-                </div>
-                <div class="interest-card">
-                    <div class="interest-icon">
-                        <i data-feather="share-2"></i>
-                    </div>
-                    <h3>Content Sharing</h3>
-                    <p>I upload and share movies and web series on Telegram, which has taught me about digital media management.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Goals Section -->
-        <section class="goals-section">
-            <div class="section-header">
-                <h2><i data-feather="target"></i>My Goals & Aspirations</h2>
-            </div>
-            <div class="goals-container">
-                <div class="goals-grid">
-                    <div class="goal-item">
-                        <div class="goal-number">1</div>
-                        <div class="goal-content">
-                            <h3>Career Start</h3>
-                            <p>Land my first entry-level IT position where I can learn from experienced professionals and contribute to real projects.</p>
-                        </div>
-                    </div>
-                    <div class="goal-item">
-                        <div class="goal-number">2</div>
-                        <div class="goal-content">
-                            <h3>Skill Development</h3>
-                            <p>Continue building my technical skills and gain practical experience in programming, cloud computing, and data management.</p>
-                        </div>
-                    </div>
-                    <div class="goal-item">
-                        <div class="goal-number">3</div>
-                        <div class="goal-content">
-                            <h3>Complete Education</h3>
-                            <p>Successfully complete my BCA degree in June 2026 while gaining practical work experience.</p>
-                        </div>
-                    </div>
-                    <div class="goal-item">
-                        <div class="goal-number">4</div>
-                        <div class="goal-content">
-                            <h3>Make Impact</h3>
-                            <p>Eventually use technology to solve real problems and make a positive difference in people's lives.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Connect Section -->
-        <section class="connect-section">
-            <div class="connect-content">
-                <div class="connect-text">
-                    <h2><i data-feather="message-circle"></i>Let's Connect</h2>
-                    <p>I'm always eager to learn from others, discuss technology, or explore opportunities. Whether you're a fellow student, experienced professional, or potential employer, I'd love to connect and learn from your experiences!</p>
-                </div>
-                <div class="social-links-grid">
-                    <a href="https://github.com/Siddhantnaik909" target="_blank" class="social-link">
-                        <i data-feather="github"></i>
-                        <span>GitHub</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/siddhant-naik-349170333" target="_blank" class="social-link">
-                        <i data-feather="linkedin"></i>
-                        <span>LinkedIn</span>
-                    </a>
-                    <a href="https://t.me/Hindimarathimovies909" target="_blank" class="social-link">
-                        <i data-feather="send"></i>
-                        <span>Telegram</span>
-                    </a>
-                    <a href="mailto:siddhantnaik909@gmail.com" class="social-link">
-                        <i data-feather="mail"></i>
-                        <span>Email Me</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-socials">
-                <a href="https://github.com/Siddhantnaik909" target="_blank" title="GitHub"><i data-feather="github"></i></a>
-                <a href="https://www.linkedin.com/in/siddhant-naik-349170333" target="_blank" title="LinkedIn"><i data-feather="linkedin"></i></a>
-                <a href="https://t.me/Hindimarathimovies909" target="_blank" title="Telegram"><i data-feather="send"></i></a>
-                <a href="mailto:siddhantnaik909@gmail.com" title="Mail"><i data-feather="mail"></i></a>
-            </div>
-            <p>© 2025 Siddhant Naik | Mumbai, Maharashtra, India</p>
+      <article class="glass-card bento-span-6 reveal">
+        <div class="bento-card-header">
+          <i data-feather="code"></i>
+          <h2>Programming & Tech Stack</h2>
         </div>
-    </footer>
+        <div class="skill-bars">
+          <div>
+            <div class="skill-row-header"><span>HTML / CSS / JavaScript</span><span>85%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="85%"></div></div>
+          </div>
+          <div>
+            <div class="skill-row-header"><span>Python & Data Analysis</span><span>78%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="78%"></div></div>
+          </div>
+          <div>
+            <div class="skill-row-header"><span>Cloud & AWS Architecture</span><span>75%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="75%"></div></div>
+          </div>
+          <div>
+            <div class="skill-row-header"><span>Cybersecurity Fundamentals</span><span>72%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="72%"></div></div>
+          </div>
+        </div>
+      </article>
 
-    <script src="about.js"></script>
+      <article class="glass-card bento-span-6 reveal">
+        <div class="bento-card-header">
+          <i data-feather="briefcase"></i>
+          <h2>Experience & Simulations</h2>
+        </div>
+        <ul class="bento-list">
+          <li><strong>AWS Solutions Architecture (Forage):</strong> Designed scalable, cost-effective cloud hosting architectures.</li>
+          <li><strong>Deloitte Data Analytics (Forage):</strong> Performed forensic data analysis and business insight reporting.</li>
+          <li><strong>Mastercard Cybersecurity (Forage):</strong> Evaluated phishing vectors and security awareness programs.</li>
+        </ul>
+      </article>
+
+      <article class="glass-card bento-span-6 reveal">
+        <div class="bento-card-header">
+          <i data-feather="smile"></i>
+          <h2>When I'm Not Coding</h2>
+        </div>
+        <p class="bento-text">Outside of tech, I enjoy exploring new AI tools, reading about emerging technology trends, and sharpening my analytical thinking through strategy and creative pursuits.</p>
+      </article>
+
+      <article class="glass-card bento-span-6 reveal">
+        <div class="bento-card-header">
+          <i data-feather="compass"></i>
+          <h2>Goals & Aspirations</h2>
+        </div>
+        <p class="bento-text">My goal is to grow into a versatile engineer capable of architecting secure, scalable systems and crafting intuitive user-facing applications.</p>
+      </article>
+    </section>
+
+    <section class="cta-banner reveal">
+      <h2>Let's Connect</h2>
+      <p>Have an opportunity, project idea, or just want to say hello? I'd love to hear from you.</p>
+      <a href="contact.html" class="btn btn-primary"><i data-feather="mail"></i> Get In Touch</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p>&copy; 2026 Siddhant Satish Naik. All rights reserved.</p>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.skill-fill').forEach((bar) => {
+        const target = bar.getAttribute('data-width');
+        setTimeout(() => { bar.style.width = target; }, 200);
+      });
+    });
+  </script>
 </body>
 </html>

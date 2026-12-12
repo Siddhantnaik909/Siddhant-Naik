@@ -2,146 +2,164 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact | Siddhant Naik</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="contact.css">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/contact.css">
   <script src="https://unpkg.com/feather-icons"></script>
 </head>
 <body>
   <nav class="navbar">
     <div class="nav-container">
-      <div class="logo">Contact Me</div>
+      <a href="index.html" class="logo">Siddhant Naik</a>
       <ul class="nav-menu" id="nav-menu">
         <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
         <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
-        <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
         <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
         <li class="nav-item"><a href="resume.html" class="nav-link">Resume</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
         <li class="nav-item"><button id="toggle-theme" class="theme-btn" aria-label="Toggle theme">☀️</button></li>
       </ul>
-      <div class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
         <span class="bar"></span>
         <span class="bar"></span>
         <span class="bar"></span>
-      </div>
+      </button>
     </div>
   </nav>
 
-  <main class="main-container">
-    <section class="contact-section">
-      <div class="contact-header">
-        <h1><i data-feather="mail"></i>Get In Touch</h1>
-        <p class="contact-subtitle">Let's discuss your project ideas and bring them to life</p>
-      </div>
+  <header class="page-hero">
+    <div class="hero-badge">
+      <i data-feather="mail"></i>
+      <span>Let's Talk</span>
+    </div>
+    <h1>Get In <span class="gradient-text">Touch</span></h1>
+    <p class="hero-subtitle">Have a question, opportunity, or collaboration in mind? Send me a message below.</p>
+  </header>
 
-      <div class="contact-content">
-        <div class="contact-info-card">
-          <h2><i data-feather="user"></i>Contact Information</h2>
-          <div class="info-item">
-            <i data-feather="user-check"></i>
-            <div>
-              <h3>Siddhant Satish Naik</h3>
-              <p>IT Support & Cybersecurity Enthusiast</p>
-            </div>
-          </div>
-          <div class="info-item">
+  <main class="container">
+    <div class="contact-grid">
+      <section class="glass-card reveal">
+        <h2 class="section-heading" style="font-size: 1.1rem; margin-bottom: 0.5rem;"><i data-feather="user"></i> Contact Information</h2>
+        <p style="color: var(--text-secondary); font-size: 0.86rem;">Feel free to reach out directly through any of the channels below.</p>
+
+        <div class="contact-info-list">
+          <div class="contact-info-item">
             <i data-feather="map-pin"></i>
             <div>
-              <h3>Location</h3>
-              <p>Nala Sopara, Maharashtra, India</p>
+              <span class="contact-info-label">Location</span>
+              <span class="contact-info-value">Mumbai, Maharashtra, India</span>
             </div>
           </div>
-          <div class="info-item">
+          <div class="contact-info-item">
             <i data-feather="mail"></i>
             <div>
-              <h3>Email</h3>
-              <p><a href="mailto:siddhantnaik909@gmail.com">siddhantnaik909@gmail.com</a></p>
+              <span class="contact-info-label">Email</span>
+              <a href="mailto:siddhantnaik909@gmail.com" class="contact-info-value">siddhantnaik909@gmail.com</a>
             </div>
           </div>
-          <div class="info-item">
+          <div class="contact-info-item">
             <i data-feather="phone"></i>
             <div>
-              <h3>Phone</h3>
-              <p><a href="tel:+919833866486">+91 98338 66486</a></p>
+              <span class="contact-info-label">Phone</span>
+              <a href="tel:+919833866486" class="contact-info-value">+91-9833866486</a>
             </div>
           </div>
-          <div class="info-item">
-            <i data-feather="clock"></i>
-            <div>
-              <h3>Available</h3>
-              <p>Monday - Saturday, 10:00 AM - 8:00 PM</p>
-            </div>
-          </div>
-        </div>
-
-    <div class="contact-form-card">
-  <h2><i data-feather="send"></i>Send Message</h2>
-  
-  <form id="contactForm" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
-
-    <input type="hidden" name="access_key" value="72f1b461-de04-407b-9c77-a7660e282643">
-
-    <div class="form-row">
-      <div class="form-group">
-        <input type="text" class="form-input" name="first_name" placeholder="First Name" required>
-        <span class="form-line"></span>
-      </div>
-      <div class="form-group">
-        <input type="text" class="form-input" name="last_name" placeholder="Last Name" required>
-        <span class="form-line"></span>
-      </div>
-    </div>
-    <div class="form-group">
-      <input type="email" class="form-input" name="user_email" placeholder="Your Email Address" required>
-      <span class="form-line"></span>
-    </div>
-    <div class="form-group">
-      <input type="text" class="form-input" name="subject" placeholder="Subject / Project Type" required>
-      <span class="form-line"></span>
-    </div>
-    <div class="form-group">
-      <textarea class="form-input" name="message" placeholder="Tell me about your project or inquiry..." rows="5" required></textarea>
-      <span class="form-line"></span>
-    </div>
-    <button type="submit" class="submit-btn">
-      <i data-feather="send"></i>
-      Send Message
-    </button>
-  </form>
-</div>
-
-
-      <div class="social-section">
-        <h3>Connect With Me</h3>
-        <div class="social-links">
-          <a href="https://github.com/Siddhantnaik909" target="_blank" title="GitHub" class="social-link">
+          <div class="contact-info-item">
             <i data-feather="github"></i>
-            <span>GitHub</span>
-          </a>
-          <a href="https://www.linkedin.com/in/siddhant-naik-349170333" target="_blank" title="LinkedIn" class="social-link">
+            <div>
+              <span class="contact-info-label">GitHub</span>
+              <a href="https://github.com/Siddhantnaik909" target="_blank" class="contact-info-value">github.com/Siddhantnaik909</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
             <i data-feather="linkedin"></i>
-            <span>LinkedIn</span>
-          </a>
-          <a href="https://wa.me/919833866486" target="_blank" title="WhatsApp" class="social-link">
-            <i data-feather="message-circle"></i>
-            <span>WhatsApp</span>
-          </a>
-          <a href="https://t.me/Hindimarathimovies909" target="_blank" title="Telegram" class="social-link">
-            <i data-feather="send"></i>
-            <span>Telegram</span>
-          </a>
+            <div>
+              <span class="contact-info-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/siddhant-naik-cs/" target="_blank" class="contact-info-value">linkedin.com/in/siddhant-naik-cs</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i data-feather="code"></i>
+            <div>
+              <span class="contact-info-label">Google Developer Profile</span>
+              <a href="https://me.developers.google.com/u/107767142697567528433" target="_blank" class="contact-info-value">Google Developers Profile</a>
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <section class="glass-card reveal">
+        <h2 class="section-heading" style="font-size: 1.1rem; margin-bottom: 0.75rem;"><i data-feather="send"></i> Send Message</h2>
+        <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="8f57590b-36b3-49f9-909a-0c54d97e3175">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="john@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" class="form-control" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary"><i data-feather="send"></i> Send Message</button>
+          <p id="form-status" class="form-status">Thank you! Your message has been prepared.</p>
+        </form>
+      </section>
+    </div>
   </main>
 
-  <footer class="footer">
-    <div class="footer-content">
-      <p>© 2025 Siddhant Naik | Mumbai, Maharashtra, India</p>
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
     </div>
+    <p>&copy; 2026 Siddhant Satish Naik. All rights reserved.</p>
   </footer>
 
-  <script src="contact.js"></script>
+  <script src="js/theme.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('contact-form');
+      const status = document.getElementById('form-status');
+      if (form && status) {
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const submitBtn = form.querySelector('button[type="submit"]');
+          submitBtn.disabled = true;
+          status.textContent = 'Sending...';
+          status.classList.add('show');
+
+          try {
+            const res = await fetch('https://api.web3forms.com/submit', {
+              method: 'POST',
+              body: new FormData(form)
+            });
+            const data = await res.json();
+            if (data.success) {
+              status.textContent = 'Thank you! Your message has been sent.';
+              form.reset();
+            } else {
+              status.textContent = 'Something went wrong. Please try again.';
+            }
+          } catch {
+            status.textContent = 'Network error. Please try again later.';
+          } finally {
+            submitBtn.disabled = false;
+          }
+        });
+      }
+    });
+  </script>
 </body>
 </html>

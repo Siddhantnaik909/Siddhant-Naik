@@ -2,266 +2,426 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Projects | Siddhant Naik</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="projects.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Siddhant Satish Naik</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/projects.css">
   <script src="https://unpkg.com/feather-icons"></script>
 </head>
 <body>
-  <nav>
-    <div class="logo">My Projects</div>
-    <ul class="menu" id="menu">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="projects.html" class="selected">Projects</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><button id="toggle-theme" aria-label="Toggle light mode">☀️</button></li>
-    </ul>
-    <div class="hamburger" id="hamburger" aria-label="Toggle navigation">
-      <div></div>
-      <div></div>
-      <div></div>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Siddhant Naik</a>
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="projects.html" class="nav-link active">Projects</a></li>
+        <li class="nav-item"><a href="resume.html" class="nav-link">Resume</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        <li class="nav-item"><button id="toggle-theme" class="theme-btn" aria-label="Toggle theme">☀️</button></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
     </div>
   </nav>
 
+  <header class="page-hero">
+    <div class="hero-badge">
+      <i data-feather="layers"></i>
+      <span>Live Applications &amp; Builds</span>
+    </div>
+    <h1>Key Projects &amp; <span class="gradient-text">Live Apps</span></h1>
+    <p class="hero-subtitle">Full-stack web applications, REST APIs, and interactive frontend experiences deployed on Render.</p>
+  </header>
+
   <main class="container">
-    <h1 class="section-title">AI Portfolios Built</h1>
-      <div class="project-card">
-        <div class="project-title">GitHub Profile</div>
-        <div class="project-desc">
-          All my open-source projects, code, and portfolio repositories.<br>
-          <strong>Username:</strong> Siddhantnaik909
-        </div>
-        <div class="project-actions">
-          <a href="https://github.com/Siddhantnaik909" class="project-btn" target="_blank">
-            <i data-feather="github"></i> GitHub
-          </a>
-        </div>
+    <div class="controls-bar">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All (22)</button>
+        <button class="filter-btn" data-filter="enterprise">Enterprise</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+        <button class="filter-btn" data-filter="automation">Automation</button>
+        <button class="filter-btn" data-filter="android">Android</button>
+        <button class="filter-btn" data-filter="games">Games</button>
       </div>
-
-      <div class="project-card">
-        <div class="project-title">Smart Calculator Hub</div>
-        <div class="project-desc">
-          Advanced calculator web app for quick and flexible calculations.<br>
-          Tech: HTML, CSS, JavaScript
-        </div>
-        <div class="project-actions">
-          <a href="https://siddhantnaik909.github.io/Smart-Calculator-Hub/" class="project-btn" target="_blank">
-            <i data-feather="external-link"></i> Live Demo
-          </a>
-          <a href="https://github.com/Siddhantnaik909/Smart-Calculator-Hub" class="project-btn" target="_blank">
-            <i data-feather="github"></i> GitHub
-          </a>
-        </div>
+      <div class="view-toggle" aria-label="View mode">
+        <button class="view-btn active" data-view="grid" title="Grid view"><i data-feather="grid"></i></button>
+        <button class="view-btn" data-view="list" title="List view"><i data-feather="list"></i></button>
       </div>
+    </div>
 
-  
-    <h2 class="section-title">Certificates</h2>
-    <section class="certificate-carousel-wrapper" id="certificateCarousel">
-      
-      <!-- AWS Solutions Architecture Certificate -->
-      <div class="certificate-slide active">
-        <img src="Certificate1.png" alt="AWS Solutions Architecture Certificate" class="certificate-img" loading="lazy">
-        <h3>AWS Solutions Architecture Job Simulation</h3>
-        <ul>
-          <li>Designed a simple, scalable hosting architecture using AWS services.</li>
-          <li>Completed practical tasks in cloud infrastructure design and optimization.</li>
-          <li>Certified by Tom Brunskill, CEO & Co-Founder of Forage in January 2025.</li>
-        </ul>
-        <div class="certificate-actions">
-          <a href="Certificate1.pdf" target="_blank" class="certificate-btn">Open Certificate</a>
-          <a href="Certificate1.pdf" download class="certificate-btn">Download Certificate</a>
+    <section class="projects-grid">
+      <article class="glass-card project-card reveal" data-category="enterprise">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="briefcase"></i></div>
+          <span class="tag">Enterprise B2B CMS</span>
         </div>
-      </div>
-
-      <!-- Deloitte Data Analytics Certificate -->
-      <div class="certificate-slide">
-        <img src="Certificate2.png" alt="Deloitte Simulation Certificate" class="certificate-img" loading="lazy">
-        <h3>Deloitte Australia Data Analytics Job Simulation</h3>
-        <ul>
-          <li>Completed a Deloitte job simulation focusing on data analysis and forensic technology.</li>
-          <li>Created an interactive data dashboard using Tableau.</li>
-          <li>Utilized Excel to classify data and draw meaningful business conclusions.</li>
-        </ul>
-        <div class="certificate-actions">
-          <a href="Certificate2.pdf" target="_blank" class="certificate-btn">Open Certificate</a>
-          <a href="Certificate2.pdf" download class="certificate-btn">Download Certificate</a>
+        <h3>MYG Engineering — Enterprise B2B CMS</h3>
+        <p>Enterprise B2B CMS and website platform for MYG Engineering, featuring an industrial product catalog, RFQ and sales workflows, PDF/document tools, HRMS, role-based authentication, and Firebase data management.</p>
+        <div class="project-tags">
+          <span class="tag">React 19</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">Express.js</span>
+          <span class="tag">Firebase</span>
+          <span class="tag">Tailwind CSS</span>
         </div>
-      </div>
+        <span class="btn btn-secondary" style="margin-top: 0.5rem; cursor: default; opacity: 0.85;"><i data-feather="lock"></i> Private Client Project</span>
+      </article>
 
-      <!-- Tata Cybersecurity Certificate -->
-      <div class="certificate-slide">
-        <img src="Certificate3.png" alt="Tata Cybersecurity Certificate" class="certificate-img" loading="lazy">
-        <h3>Tata Cybersecurity Analyst Job Simulation</h3>
-        <ul>
-          <li>Completed a job simulation focused on Identity and Access Management (IAM).</li>
-          <li>Gained expertise in cybersecurity best practices and business alignment.</li>
-          <li>Created documentation and presentations on security implementation strategies.</li>
-        </ul>
-        <div class="certificate-actions">
-          <a href="Certificate3.pdf" target="_blank" class="certificate-btn">Open Certificate</a>
-          <a href="Certificate3.pdf" download class="certificate-btn">Download Certificate</a>
+      <article class="glass-card project-card reveal" data-category="automation">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="send"></i></div>
+          <span class="tag">Automation</span>
         </div>
-      </div>
-
-      <!-- Microsoft Azure Computer Vision Certificate -->
-      <div class="certificate-slide">
-        <img src="Certificate4.jpg" alt="Microsoft Azure Certificate" class="certificate-img" loading="lazy">
-        <h3>Microsoft Azure Computer Vision Project</h3>
-        <ul>
-          <li>Built a computer vision app with Azure Cognitive Services.</li>
-          <li>Completed August 29, 2025 through Microsoft/Coursera platform.</li>
-          <li>Instructed by Catalin Popa (Microsoft Azure MVP, Microsoft MCT).</li>
-        </ul>
-        <div class="certificate-actions">
-          <a href="Certificate4.pdf" target="_blank" class="certificate-btn">Open Certificate</a>
-          <a href="Certificate4.pdf" download class="certificate-btn">Download Certificate</a>
+        <h3>WhatsApp-Agent — Bulk Messaging Platform</h3>
+        <p>Multi-user WhatsApp automation platform with persistent background campaigns, Excel/CSV imports, message templates, QR sessions, and PDF/Excel exports.</p>
+        <div class="project-tags">
+          <span class="tag">Node.js</span>
+          <span class="tag">Baileys</span>
+          <span class="tag">SheetJS</span>
+          <span class="tag">jsPDF</span>
         </div>
-      </div>
+        <a href="https://github.com/lifegoaluse/WhatsApp-Agent" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="github"></i> Repository</a>
+      </article>
 
-      <!-- WordPress Website Development Certificate -->
-      <div class="certificate-slide">
-        <img src="Certificate5.jpg" alt="WordPress Certificate" class="certificate-img" loading="lazy">
-        <h3>Create A Website Using WordPress</h3>
-        <ul>
-          <li>Mastered WordPress development with free hosting and sub-domain setup.</li>
-          <li>Completed August 22, 2024 through Deprecated Guided Projects on Coursera.</li>
-          <li>Gained hands-on experience in website creation and content management.</li>
-        </ul>
-        <div class="certificate-actions">
-          <a href="Certificate5.pdf" target="_blank" class="certificate-btn">Open Certificate</a>
-          <a href="Certificate5.pdf" download class="certificate-btn">Download Certificate</a>
+      <article class="glass-card project-card reveal" data-category="enterprise">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="bar-chart-2"></i></div>
+          <span class="tag">Enterprise Portal</span>
         </div>
-      </div>
-
-      <!-- Microsoft Excel Certificate -->
-      <div class="certificate-slide">
-        <img src="Certificate6.jpg" alt="Microsoft Excel Certificate" class="certificate-img" loading="lazy">
-        <h3>Getting Started with Microsoft Excel</h3>
-        <ul>
-          <li>Mastered fundamental Excel skills and data manipulation techniques.</li>
-          <li>Completed August 29, 2025 through Coursera Project Network.</li>
-          <li>Instructed by Summer Scaggs, Subject Matter Expert at Freedom Learning Group.</li>
-        </ul>
-        <div class="certificate-actions">
-          <a href="Certificate6.pdf" target="_blank" class="certificate-btn">Open Certificate</a>
-          <a href="Certificate6.pdf" download class="certificate-btn">Download Certificate</a>
+        <h3>MSEDCL QA &amp; Analytics Portal</h3>
+        <p>Enterprise quality-assurance and contact-center analytics portal for MSEDCL featuring audit ingestion, dashboards, PIP governance, RBAC, and report exports.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">Flask</span>
+          <span class="tag">React</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">SQLite</span>
         </div>
-      </div>
+        <a href="https://github.com/lifegoaluse/MSEDCL-WEB-SITE-" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="github"></i> Repository</a>
+      </article>
 
-      <!-- SEO with Squarespace Certificate -->
-      <div class="certificate-slide">
-        <img src="Certificate7.jpg" alt="SEO Squarespace Certificate" class="certificate-img" loading="lazy">
-        <h3>Search Engine Optimization (SEO) with Squarespace</h3>
-        <ul>
-          <li>Learned advanced SEO techniques and implementation strategies.</li>
-          <li>Completed August 29, 2025 through Coursera Project Network.</li>
-          <li>Instructed by Heather Dileepan, Subject Matter Expert at Freedom Learning Group.</li>
-        </ul>
-        <div class="certificate-actions">
-          <a href="Certificate7.pdf" target="_blank" class="certificate-btn">Open Certificate</a>
-          <a href="Certificate7.pdf" download class="certificate-btn">Download Certificate</a>
+      <article class="glass-card project-card reveal" data-category="fullstack">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="clipboard"></i></div>
+          <span class="tag">Data Platform</span>
         </div>
-      </div>
-
-      <!-- Chatfuel Messenger Chatbot Certificate -->
-      <div class="certificate-slide">
-        <img src="Certificate8.jpg" alt="Chatfuel Certificate" class="certificate-img" loading="lazy">
-        <h3>Create a Lead Generation Messenger Chatbot using Chatfuel</h3>
-        <ul>
-          <li>Developed automated lead generation chatbots using Chatfuel platform.</li>
-          <li>Completed August 29, 2025 through Coursera Project Network.</li>
-          <li>Instructed by Abhishek Jha, Data Science & Business Subject Matter Expert.</li>
-        </ul>
-        <div class="certificate-actions">
-          <a href="Certificate8.pdf" target="_blank" class="certificate-btn">Open Certificate</a>
-          <a href="Certificate8.pdf" download class="certificate-btn">Download Certificate</a>
+        <h3>Business-Data-Collector</h3>
+        <p>Mobile-first business data collection and form-management platform with a custom form builder, respondent portal, approval workflows, and automated exports.</p>
+        <div class="project-tags">
+          <span class="tag">React</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">Vite</span>
+          <span class="tag">Supabase</span>
+          <span class="tag">Firebase</span>
         </div>
-      </div>
+        <a href="https://github.com/lifegoaluse/Business-Data-Collector" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="github"></i> Repository</a>
+      </article>
 
-      <!-- SEBI Investor Awareness Test Certificate -->
-      <div class="certificate-slide">
-        <img src="Certificate9.jpg" alt="SEBI Investor Awareness Test Certificate" class="certificate-img" loading="lazy">
-        <h3>SEBI Investor Awareness Test</h3>
-        <ul>
-          <li><strong>Name:</strong> Siddhant Satish Naik</li>
-          <li><strong>Completion Date:</strong> August 28, 2025</li>
-          <li><strong>Enrollment Number:</strong> NISM20250000246056</li>
-          <li>Certified by Securities and Exchange Board of India (SEBI) and NISM.</li>
-        </ul>
-        <div class="certificate-actions">
-          <a href="Certificate9.pdf" target="_blank" class="certificate-btn">Open Certificate</a>
-          <a href="Certificate9.pdf" download class="certificate-btn">Download Certificate</a>
+      <article class="glass-card project-card reveal" data-category="games">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="box"></i></div>
+          <span class="tag">Web &amp; Android Game</span>
         </div>
-      </div>
-
-      <!-- iOS Development Certificate -->
-      <div class="certificate-slide">
-        <img src="Certificate10.jpg" alt="iOS Development Certificate" class="certificate-img" loading="lazy">
-        <h3>iOS Development for Beginners</h3>
-        <ul>
-          <li>Completed a 4-week comprehensive course on iOS Development for Beginners.</li>
-          <li>Mastered Swift programming language and iOS app building fundamentals.</li>
-          <li>Certified by Mr. Sandeep Jain, Founder & CEO, GeeksforGeeks.</li>
-        </ul>
-        <div class="certificate-actions">
-          <a href="Certificate10.pdf" target="_blank" class="certificate-btn">Open Certificate</a>
-          <a href="Certificate10.pdf" download class="certificate-btn">Download Certificate</a>
+        <h3>Eightfold Block Garden</h3>
+        <p>React 19 block-placement puzzle game packaged for Android with Capacitor 8, featuring scoring, daily rewards, power-ups, local saves, and AdMob integration.</p>
+        <div class="project-tags">
+          <span class="tag">React 19</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">Capacitor 8</span>
+          <span class="tag">Tailwind CSS</span>
         </div>
-      </div>
+        <a href="https://github.com/lifegoaluse/eightfold-block-garden" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="github"></i> Repository</a>
+      </article>
 
-      <!-- Generative AI Mastermind Certificate -->
-      <div class="certificate-slide">
-        <img src="Certificate11.png" alt="Generative AI Mastermind Certificate" class="certificate-img" loading="lazy">
-        <h3>Generative AI Mastermind</h3>
-        <ul>
-          <li>Successfully completed the comprehensive Generative AI Mastermind course from Outskill.</li>
-          <li>Certificate presented by Vaibhav Sisinty, Founder of Outskill.</li>
-          <li>Gained foundational and advanced knowledge in generative artificial intelligence.</li>
-        </ul>
-        <div class="certificate-actions">
-          <a href="Certificate11.pdf" target="_blank" class="certificate-btn">Open Certificate</a>
-          <a href="Certificate11.pdf" download class="certificate-btn">Download Certificate</a>
+      <article class="glass-card project-card reveal" data-category="fullstack">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="message-square"></i></div>
+          <span class="tag">Business Web App</span>
         </div>
-      </div>
-
-      <!-- Discovery School Super League Certificate -->
-      <div class="certificate-slide">
-        <img src="Certificate12.jpg" alt="Discovery School Super League Certificate" class="certificate-img" loading="lazy">
-        <h3>Discovery School Super League 2020-21</h3>
-        <ul>
-          <li>Participated in nationwide school-level Science and Math quiz competition.</li>
-          <li>Competition organized by Discovery Channel & BYJU'S.</li>
-          <li>Represented Matoshri Rakhmabai Gaikwad Vidyalaya Kalyan.</li>
-          <li>Awarded Certificate of Participation for 2020-21 edition.</li>
-        </ul>
-        <div class="certificate-actions">
-          <a href="Certificate12.pptx" target="_blank" class="certificate-btn">Open Certificate</a>
-          <a href="Certificate12.pptx" download class="certificate-btn">Download Certificate</a>
+        <h3>WhatsApp CRM &amp; Customer Portal</h3>
+        <p>Centralized customer relationship management dashboard for streamlined business chat, contact tracking, and organized conversational logs.</p>
+        <div class="project-tags">
+          <span class="tag">Node.js</span>
+          <span class="tag">Express.js</span>
+          <span class="tag">REST APIs</span>
+          <span class="tag">Render</span>
         </div>
-      </div>
+        <a href="https://whatsapp-crm-0559.onrender.com" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="external-link"></i> Live App</a>
+      </article>
 
+      <article class="glass-card project-card reveal" data-category="fullstack">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="server"></i></div>
+          <span class="tag">Backend REST API</span>
+        </div>
+        <h3>Vi-MiniStore – E-Commerce API</h3>
+        <p>E-commerce backend service providing structured RESTful API endpoints for product catalogs, cart management, orders, and CORS middleware.</p>
+        <div class="project-tags">
+          <span class="tag">Node.js</span>
+          <span class="tag">Express.js</span>
+          <span class="tag">JSON</span>
+          <span class="tag">Render</span>
+        </div>
+        <a href="https://vi-ministore-backend.onrender.com" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="external-link"></i> Live Service</a>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="fullstack">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="check-square"></i></div>
+          <span class="tag">Interactive Web App</span>
+        </div>
+        <h3>Online Voting Management System</h3>
+        <p>Digital ballot casting and election management web application with voter verification checks, duplicate prevention, and real-time tallying.</p>
+        <div class="project-tags">
+          <span class="tag">JavaScript</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">HTML5/CSS3</span>
+        </div>
+        <div style="display: flex; gap: 0.6rem; margin-top: 0.5rem;">
+          <a href="https://ob-voting.onrender.com" target="_blank" class="btn btn-primary" style="flex: 1;"><i data-feather="external-link"></i> Live</a>
+          <a href="https://github.com/Siddhantnaik909/OB-Voting-" target="_blank" class="btn btn-secondary" style="flex: 1;"><i data-feather="github"></i> Code</a>
+        </div>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="fullstack">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="book"></i></div>
+          <span class="tag">Full-Stack Web App</span>
+        </div>
+        <h3>My Journal – Digital Notes App</h3>
+        <p>Productivity journaling tool for drafting, editing, categorizing, and preserving personal reflections with organized timestamps and search.</p>
+        <div class="project-tags">
+          <span class="tag">JavaScript (ES6+)</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">Express.js</span>
+        </div>
+        <a href="https://my-journal-eqk8.onrender.com" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="external-link"></i> Live App</a>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="games">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="grid"></i></div>
+          <span class="tag">Interactive Frontend</span>
+        </div>
+        <h3>Interactive Match Card Game</h3>
+        <p>Memory card matching game featuring CSS3 keyframe card-flipping animations, score counters, timer, and win conditions.</p>
+        <div class="project-tags">
+          <span class="tag">JavaScript</span>
+          <span class="tag">CSS3 Animations</span>
+          <span class="tag">Mobile-First</span>
+        </div>
+        <a href="https://match-card-game-6zfi.onrender.com" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="external-link"></i> Play Demo</a>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="fullstack">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="cpu"></i></div>
+          <span class="tag">Full-Stack</span>
+        </div>
+        <h3>Smart-Calculator-Hub-2</h3>
+        <p>Centralized calculator platform offering scientific, EMI, BMI, age, and percentage calculations with user authentication and Express/MongoDB backend.</p>
+        <div class="project-tags">
+          <span class="tag">JavaScript</span>
+          <span class="tag">Express.js</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">bcrypt</span>
+        </div>
+        <a href="https://github.com/Siddhantnaik909/Smart-Calculator-Hub-2" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="github"></i> Repository</a>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="automation">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="youtube"></i></div>
+          <span class="tag">Automation</span>
+        </div>
+        <h3>YouTube Automation Platform</h3>
+        <p>Automation and management platform for YouTube workflows using scheduled operations, reporting, Playwright, SQLite, and AI integrations.</p>
+        <div class="project-tags">
+          <span class="tag">Node.js</span>
+          <span class="tag">Express.js</span>
+          <span class="tag">Playwright</span>
+          <span class="tag">SQLite</span>
+        </div>
+        <a href="https://github.com/Siddhantnaik909/Youtube-automation" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="github"></i> Repository</a>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="fullstack">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="file-text"></i></div>
+          <span class="tag">Utility App</span>
+        </div>
+        <h3>Notes Converter App</h3>
+        <p>Offline web application for converting uploaded PDF, Word (DOC/DOCX), TXT, and RTF documents into clean summaries with copy and download support.</p>
+        <div class="project-tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">PDF / DOCX</span>
+        </div>
+        <a href="https://github.com/Siddhantnaik909/Notes-converter-app" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="github"></i> Repository</a>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="fullstack">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="cloud-rain"></i></div>
+          <span class="tag">Dashboard</span>
+        </div>
+        <h3>Aura Weather Dashboard</h3>
+        <p>Weather dashboard featuring glassmorphism UI, animated visualizations, and atmospheric analytics powered by Express.js.</p>
+        <div class="project-tags">
+          <span class="tag">JavaScript</span>
+          <span class="tag">Express.js</span>
+          <span class="tag">CSS3</span>
+        </div>
+        <a href="https://github.com/Siddhantnaik909/aura-weather-dashboard" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="github"></i> Repository</a>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="android">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="smartphone"></i></div>
+          <span class="tag">Android App</span>
+        </div>
+        <h3>Indic-Speak</h3>
+        <p>Indic-language voice and text-to-speech Android application with versioned APK releases and integrity verification.</p>
+        <div class="project-tags">
+          <span class="tag">Kotlin</span>
+          <span class="tag">Android APK</span>
+          <span class="tag">SHA-256</span>
+        </div>
+        <a href="https://github.com/lifegoaluse/vv-indic-speak" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="download"></i> APK Releases</a>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="android">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="smartphone"></i></div>
+          <span class="tag">Android App</span>
+        </div>
+        <h3>WorkLog</h3>
+        <p>Team productivity and work-log Android application distributed via versioned APK releases with package metadata.</p>
+        <div class="project-tags">
+          <span class="tag">Android APK</span>
+          <span class="tag">GitHub Releases</span>
+          <span class="tag">SHA-256</span>
+        </div>
+        <a href="https://github.com/lifegoaluse/vv-worklog" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="download"></i> APK Releases</a>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="android">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="smartphone"></i></div>
+          <span class="tag">Android App</span>
+        </div>
+        <h3>AutoCare Studio</h3>
+        <p>Car-wash and auto-care Android application published with versioned APK releases and VersionVault distribution.</p>
+        <div class="project-tags">
+          <span class="tag">Android APK</span>
+          <span class="tag">VersionVault</span>
+        </div>
+        <a href="https://github.com/lifegoaluse/vv-autocare-studio" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="download"></i> APK Releases</a>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="android">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="smartphone"></i></div>
+          <span class="tag">Android App</span>
+        </div>
+        <h3>Wash Go</h3>
+        <p>On-demand wash service Android application with managed APK release distribution, release notes, and SHA-256 verification.</p>
+        <div class="project-tags">
+          <span class="tag">Android APK</span>
+          <span class="tag">GitHub Releases</span>
+          <span class="tag">SHA-256</span>
+        </div>
+        <a href="https://github.com/lifegoaluse/vv-wash-go" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="download"></i> APK Releases</a>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="android">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="smartphone"></i></div>
+          <span class="tag">Android App</span>
+        </div>
+        <h3>HR Hub</h3>
+        <p>Human-resources Android application distributed with documented APK versions, checksums, and installation guidance.</p>
+        <div class="project-tags">
+          <span class="tag">Android APK</span>
+          <span class="tag">GitHub Releases</span>
+          <span class="tag">SHA-256</span>
+        </div>
+        <a href="https://github.com/lifegoaluse/vv-hr-hub" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="download"></i> APK Releases</a>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="android">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="smartphone"></i></div>
+          <span class="tag">Android App</span>
+        </div>
+        <h3>Articles Quiz</h3>
+        <p>Android quiz application for Articles distributed through versioned GitHub Releases with integrity checks.</p>
+        <div class="project-tags">
+          <span class="tag">Android APK</span>
+          <span class="tag">GitHub Releases</span>
+          <span class="tag">SHA-256</span>
+        </div>
+        <a href="https://github.com/lifegoaluse/vv-articles" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="download"></i> APK Releases</a>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="android">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="smartphone"></i></div>
+          <span class="tag">Android App</span>
+        </div>
+        <h3>VersionVault</h3>
+        <p>Versioned Android release manager application with browser download support and SHA-256 verification.</p>
+        <div class="project-tags">
+          <span class="tag">Android APK</span>
+          <span class="tag">GitHub Releases</span>
+          <span class="tag">SHA-256</span>
+        </div>
+        <a href="https://github.com/lifegoaluse/vv-versionvault" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="download"></i> APK Releases</a>
+      </article>
+
+      <article class="glass-card project-card reveal" data-category="android">
+        <div class="project-top">
+          <div class="project-icon"><i data-feather="smartphone"></i></div>
+          <span class="tag">Android Game</span>
+        </div>
+        <h3>BlockPop</h3>
+        <p>Android puzzle game published with versioned APK distribution and SHA-256 integrity verification.</p>
+        <div class="project-tags">
+          <span class="tag">Android APK</span>
+          <span class="tag">GitHub Releases</span>
+          <span class="tag">SHA-256</span>
+        </div>
+        <a href="https://github.com/lifegoaluse/vv-blockpop" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;"><i data-feather="download"></i> APK Releases</a>
+      </article>
     </section>
 
-
-      <button id="prevSlide" class="carousel-btn">&#8592;</button>
-      <button id="nextSlide" class="carousel-btn">&#8594;</button>
-      <div class="carousel-indicators" id="carouselIndicators"></div>
+    <section class="reveal" style="text-align: center;">
+      <h2 class="section-heading" style="justify-content: center;"><i data-feather="award"></i> Looking for Certificates?</h2>
+      <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">All 12 verified certificates and simulations are showcased with category filters on the Home page.</p>
+      <a href="index.html" class="btn btn-primary"><i data-feather="arrow-right"></i> Browse All Certificates</a>
     </section>
   </main>
 
-  <footer>
-    <div class="footer-socials">
-      <a href="https://github.com/Siddhantnaik909" target="_blank" title="GitHub"><i data-feather="github"></i></a>
-      <a href="https://www.linkedin.com/in/siddhant-naik-349170333" target="_blank" title="LinkedIn"><i data-feather="linkedin"></i></a>
-      <a href="https://t.me/Hindimarathimovies909" target="_blank" title="Telegram"><i data-feather="send"></i></a>
-      <a href="mailto:siddhantnaik909@gmail.com" title="Mail"><i data-feather="mail"></i></a>
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
     </div>
-    <small>© 2025 Siddhant Naik</small>
+    <p>&copy; 2026 Siddhant Satish Naik. All rights reserved.</p>
   </footer>
 
-  <script src="projects.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/projects.js"></script>
 </body>
-  </html>
+</html>
